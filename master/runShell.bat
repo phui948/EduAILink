@@ -1,0 +1,1 @@
+npx vite optimize --force && npm run dev:h5

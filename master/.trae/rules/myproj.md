@@ -1,0 +1,2 @@
+- 本项目基于 Nuxt.js 4.4.4+vue 技术构建的一个资讯类网站，项目名称为“**基于AI的产教研融合与协同创新系统**”，采用**SSR**技术实现SEO友好
+- 采用 Nuxt UI 技术，对应组件可以参考： [https://ui.nuxt.com/docs/components](https://ui.nuxt.com/docs/components)

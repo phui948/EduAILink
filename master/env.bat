@@ -1,0 +1,1 @@
+.\py312\python.exe -m venv .venv 

@@ -1,0 +1,6 @@
+{
+  "database": {
+    "path": "eduAILink.db",
+    "type": "sqlite"
+  }
+}
